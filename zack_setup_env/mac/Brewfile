@@ -1,0 +1,171 @@
+tap "1history/onehistory"
+tap "armmbed/formulae"
+tap "homebrew/cask-fonts"
+tap "louisbrunner/valgrind", "https://github.com/LouisBrunner/homebrew-valgrind"
+tap "osx-cross/arm"
+tap "osx-cross/avr"
+tap "peak/tap"
+tap "qmk/qmk"
+tap "shakacode/brew"
+# Zstandard is a real-time compression algorithm
+brew "zstd"
+# Color management engine supporting ICC profiles
+brew "little-cms2"
+# Image format providing lossless and lossy compression for web images
+brew "webp"
+# New file format for still image compression
+brew "jpeg-xl"
+# Codec library for encoding and decoding AV1 video streams
+brew "aom"
+# Download with resuming and segmented downloading
+brew "aria2"
+# Collection of portable C++ source libraries
+brew "boost"
+# Core application library for C
+brew "glib"
+# X.Org: Library for the Render Extension to the X11 protocol
+brew "libxrender"
+# Manage your dotfiles across multiple diverse machines, securely
+brew "chezmoi"
+# Statistics utility to count lines of code
+brew "cloc"
+# Cross-platform make
+brew "cmake"
+# Dependency manager for Cocoa projects
+brew "cocoapods"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Isolated development environments using Docker
+brew "docker-compose"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Asynchronous event library
+brew "libevent"
+# Library to load and enumerate PKCS#11 modules
+brew "p11-kit"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
+# GNU Transport Layer Security (TLS) Library
+brew "gnutls"
+# OpenType text shaping engine
+brew "harfbuzz"
+# Image processing and image analysis library
+brew "leptonica"
+# Subtitle renderer for the ASS/SSA subtitle format
+brew "libass"
+# Framework for layout and rendering of i18n text
+brew "pango"
+# Secure Reliable Transport
+brew "srt"
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@1.1"
+# Enable transparent encryption/decryption of files in a git repo
+brew "git-crypt"
+# Git extension for versioning large files
+brew "git-lfs"
+# GNU implementation of time utility
+brew "gnu-time"
+# Assuan IPC Library
+brew "libassuan"
+# Passphrase entry dialog utilizing the Assuan protocol
+brew "pinentry"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Generate introspection data for GObject libraries
+brew "gobject-introspection"
+# Library access to GnuPG
+brew "gpgme"
+# Bash and zsh history suggest box
+brew "hstr"
+# Improved top (interactive process viewer)
+brew "htop"
+# Image loading and rendering library
+brew "imlib2"
+# Library for complex text layout
+brew "libraqm"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
+# Next-gen compiler infrastructure
+brew "llvm"
+# Next-gen compiler infrastructure
+brew "llvm@16"
+# Next-gen compiler infrastructure
+brew "llvm@19"
+# Bare libuv bindings for lua
+brew "luv"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# MongoDB Shell to connect, configure, query, and work with your MongoDB database
+brew "mongosh"
+# Tool for managing OCI containers and pods
+brew "podman"
+# Atlas CLI enables you to manage your MongoDB Atlas
+brew "mongodb-atlas-cli"
+# UNIX movie player
+brew "mplayer"
+# Video processing framework with simplicity in mind
+brew "vapoursynth"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
+# Media player based on MPlayer and mplayer2
+brew "mpv"
+# NCurses Disk Usage
+brew "ncdu"
+# Fast, highly customisable system info script
+brew "neofetch"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
+# Search PDFs for strings matching a regular expression
+brew "pdfgrep"
+# Tool Command Language
+brew "tcl-tk"
+# Friendly PIL fork (Python Imaging Library)
+brew "pillow"
+# Python version management
+brew "pyenv"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.10"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.9"
+# Generic machine emulator and virtualizer
+brew "qemu"
+# Programmatically correct mistyped console commands
+brew "thefuck"
+# Simplified and community-driven man pages
+brew "tldr"
+# Terminal multiplexer
+brew "tmux"
+# Program that allows you to count code, quickly
+brew "tokei"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Internet file retriever
+brew "wget"
+# Download YouTube videos from the command-line
+brew "youtube-dl"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
+# App to build and share containerised applications and microservices
+cask "docker-desktop"
+cask "font-fira-code"
+# Utility to hide menu bar items
+cask "hiddenbar"
+# Smooths scrolling and set mouse scroll directions independently
+cask "mos"
+# Finder Toolbar app to open the current directory in Terminal or Editor
+cask "openinterminal"
+npm "@anthropic-ai/claude-code"
+npm "corepack"
+npm "eas-cli"
