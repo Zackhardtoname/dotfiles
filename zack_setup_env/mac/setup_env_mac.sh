@@ -1,12 +1,10 @@
-# Download Signal, Maccy, Rectangle, Snipaste, MonitorControl
-
-touch ~/.hushlogin
+# Unnecessary?
+# touch ~/.hushlogin
 
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-brew install hstr neovim gh thefuck zoxide pyenv
+brew bundle
 gh auth login
 # Create ~/.config/chezmoi/chezmoi.toml
-brew install chezmoi
 chezmoi apply
 
 # vim-plug
@@ -28,20 +26,20 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:
 # zsh themes
 git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k
 
-brew tap homebrew/cask-fonts
-brew install --cask font-fira-code
-
 # Import PyCharm settings; update plugins; import settings again
 
+# Unnecessary?
 # create ~/Library/KeyBindings/ and copy DefaultKeyBinding.dict there
 
 brew install 1History/onehistory/onehistory
 # Add the script by running `crontab -e` and adding `0 20 * * * ~/zack_scripts/backup_browser_history.sh`
 
+# Unnecessary?
 defaults write com.apple.finder AppleShowAllFiles -bool true
 killall Finder
 
 # iterm2
+# Unnecessary?
 # Set up control + arrow to jump by word: https://superuser.com/a/1157575/767739
 
 # Chrome
