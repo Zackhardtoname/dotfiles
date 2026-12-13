@@ -11,3 +11,5 @@
 	excludesfile = ~/.gitignore_global
 [http]
 	postBuffer = 157286400
+[init]
+	defaultBranch = main
